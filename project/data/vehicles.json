@@ -1,0 +1,23 @@
+[
+    {
+        "id": "1",
+        "name": "Toyota Corolla",
+        "type": "Sedan",
+        "price": "20000",
+        "image": "https:\/\/i.imgur.com\/vVGRRps.jpeg"
+    },
+    {
+        "id": "2",
+        "name": "Honda Civic",
+        "type": "Sedan",
+        "price": "22000",
+        "image": "https:\/\/i.imgur.com\/CKNTjox.jpeg"
+    },
+    {
+        "id": "3",
+        "name": "Ford Mustang",
+        "type": "Coupe",
+        "price": "35000",
+        "image": "https:\/\/i.imgur.com\/xy31YQ6.jpeg"
+    }
+]
